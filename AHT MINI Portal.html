@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acute - Main Portal</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #3b82f6;
+      --bg: #f8fafc;
+      --text-main: #1e293b;
+      --text-mut: #64748b;
+      --line: #e2e8f0;
+    }
+    * { box-sizing: border-box; font-family: 'Inter', system-ui, sans-serif; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--text-main); min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; }
+    
+    .portal-container { max-width: 1050px; width: 100%; text-align: center; }
+    
+    .header { margin-bottom: 48px; display: flex; flex-direction: column; align-items: center; }
+    .header img { height: 80px; width: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin-bottom: 16px; background: #fff; padding: 8px; }
+    .header h1 { font-size: 28px; font-weight: 700; color: var(--primary); letter-spacing: -0.5px; }
+    .header p { color: var(--text-mut); font-size: 15px; font-weight: 500; text-transform: uppercase; letter-spacing: 1px; margin-top: 4px; }
+
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+    
+    .app-card {
+      background: #fff; border: 1px solid var(--line); border-radius: 20px;
+      padding: 32px 24px; text-decoration: none; color: inherit;
+      display: flex; flex-direction: column; align-items: center; gap: 16px;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      box-shadow: 0 4px 6px -1px rgba(0,0,0,0.02);
+      position: relative; overflow: hidden;
+    }
+    .app-card:hover { transform: translateY(-5px); box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1); border-color: var(--accent); }
+    
+    .icon-box { width: 64px; height: 64px; border-radius: 16px; display: flex; align-items: center; justify-content: center; margin-bottom: 8px; }
+    .icon-box svg { width: 32px; height: 32px; }
+    
+    .app-card h2 { font-size: 20px; font-weight: 700; color: var(--primary); }
+    .app-card p { font-size: 14px; color: var(--text-mut); line-height: 1.5; }
+
+    /* Theme Colors for Icons */
+    .theme-task { background: #eff6ff; color: #3b82f6; }
+    .theme-ihr { background: #fef2f2; color: #ef4444; } /* Red for Rejection */
+    .theme-fpa { background: #f0fdf4; color: #22c55e; } /* Green for Approval */
+
+    @media (max-width: 768px) {
+      .cards-grid { grid-template-columns: 1fr; }
+      .header img { height: 64px; }
+      .header h1 { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="portal-container">
+    
+    <!-- HEADER WITH LOGO -->
+    <div class="header">
+      <img src="https://lh3.googleusercontent.com/d/1NOLvH2TcW2S3LO5IVIRNof31NPXniwdq" alt="Acute Logo">
+      <h1>Acute</h1>
+      <p>Main Portal</p>
+    </div>
+
+    <!-- 3 APP LINKS -->
+    <div class="cards-grid">
+      
+      <!-- 1. TASK REMINDER -->
+      <a href="PASTE_TASK_REMINDER_LINK_HERE" target="_blank" class="app-card">
+        <div class="icon-box theme-task">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path></svg>
+        </div>
+        <h2>Task Reminder</h2>
+        <p>Manage daily, monthly, and quarterly tasks. Track document validation progress.</p>
+      </a>
+
+      <!-- 2. IHR SYSTEM -->
+      <a href="PASTE_IHR_LINK_HERE" target="_blank" class="app-card">
+        <div class="icon-box theme-ihr">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+        </div>
+        <h2>IHR System</h2>
+        <p>In-house Rejection Monitor. Track, analyze, and manage internal rejection data.</p>
+      </a>
+
+      <!-- 3. FPA SYSTEM -->
+      <a href="PASTE_FPA_LINK_HERE" target="_blank" class="app-card">
+        <div class="icon-box theme-fpa">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+        </div>
+        <h2>FPA System</h2>
+        <p>First Piece Approval for EOLT. Streamline the approval process for new parts.</p>
+      </a>
+
+    </div>
+  </div>
+
+</body>
+</html>
