@@ -24,7 +24,7 @@
     .header h1 { font-size: 28px; font-weight: 700; color: var(--primary); letter-spacing: -0.5px; }
     .header p { color: var(--text-mut); font-size: 15px; font-weight: 500; text-transform: uppercase; letter-spacing: 1px; margin-top: 4px; }
 
-    .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
     
     .app-card {
       background: #fff; border: 1px solid var(--line); border-radius: 20px;
@@ -46,6 +46,7 @@
     .theme-task { background: #eff6ff; color: #3b82f6; }
     .theme-ihr { background: #fef2f2; color: #ef4444; } /* Red for Rejection */
     .theme-fpa { background: #f0fdf4; color: #22c55e; } /* Green for Approval */
+    .theme-label { background: #fff7ed; color: #f97316; } /* Orange for Label */
 
     @media (max-width: 768px) {
       .cards-grid { grid-template-columns: 1fr; }
@@ -65,7 +66,7 @@
       <p>Main Portal</p>
     </div>
 
-    <!-- 3 APP LINKS -->
+    <!-- 4 APP LINKS -->
     <div class="cards-grid">
       
       <!-- 1. TASK REMINDER -->
@@ -93,6 +94,15 @@
         </div>
         <h2>FPA System</h2>
         <p>First Piece Approval for EOLT. Streamline the approval process for new parts.</p>
+      </a>
+
+      <!-- 4. TSC LABEL EDITOR -->
+      <a href="https://acuteinprocess.github.io/LEBALEDITOR/" target="_blank" class="app-card">
+        <div class="icon-box theme-label">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 7h.01M7 3h5a2 2 0 011.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A2 2 0 013 12V7a4 4 0 014-4z"></path></svg>
+        </div>
+        <h2>TSC Label Editor</h2>
+        <p>Design labels with drag and drop. Generate ready-to-print TSPL code.</p>
       </a>
 
     </div>
