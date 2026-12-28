@@ -17,14 +17,14 @@
     * { box-sizing: border-box; font-family: 'Inter', system-ui, sans-serif; margin: 0; padding: 0; }
     body { background: var(--bg); color: var(--text-main); min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; }
     
-    .portal-container { max-width: 1050px; width: 100%; text-align: center; }
+    .portal-container { max-width: 1320px; width: 100%; text-align: center; }
     
     .header { margin-bottom: 48px; display: flex; flex-direction: column; align-items: center; }
     .header img { height: 80px; width: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin-bottom: 16px; background: #fff; padding: 8px; }
     .header h1 { font-size: 28px; font-weight: 700; color: var(--primary); letter-spacing: -0.5px; }
     .header p { color: var(--text-mut); font-size: 15px; font-weight: 500; text-transform: uppercase; letter-spacing: 1px; margin-top: 4px; }
 
-    .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; }
     
     .app-card {
       background: #fff; border: 1px solid var(--line); border-radius: 20px;
@@ -48,6 +48,8 @@
     .theme-fpa { background: #f0fdf4; color: #22c55e; } /* Green for Approval */
     .theme-label { background: #fff7ed; color: #f97316; } /* Orange for Label */
 
+    .theme-complaint { background: #f5f3ff; color: #7c3aed; }
+
     @media (max-width: 768px) {
       .cards-grid { grid-template-columns: 1fr; }
       .header img { height: 64px; }
@@ -66,7 +68,7 @@
       <p>Main Portal</p>
     </div>
 
-    <!-- 4 APP LINKS -->
+    <!-- 5 APP LINKS -->
     <div class="cards-grid">
       
       <!-- 1. TASK REMINDER -->
@@ -103,6 +105,15 @@
         </div>
         <h2>TSC Label Editor</h2>
         <p>Design labels with drag and drop. Generate ready-to-print TSPL code.</p>
+      </a>
+
+      <!-- 5. COMPLAINT MONITORING -->
+      <a href="https://acute-complaint-monitor-2027.branchingaisle32.chatgpt.site/" target="_blank" rel="noopener noreferrer" class="app-card">
+        <div class="icon-box theme-complaint">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H6a2 2 0 00-2 2v13a2 2 0 002 2h12a2 2 0 002-2V7a2 2 0 00-2-2h-3M9 3h6v4H9zM8 12h8M8 16h8"></path></svg>
+        </div>
+        <h2>Complaint Monitoring</h2>
+        <p>Manage customer and supplier complaints, track corrective actions and closure status.</p>
       </a>
 
     </div>
